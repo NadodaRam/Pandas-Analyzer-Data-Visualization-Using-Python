@@ -1,0 +1,11 @@
+SalesID,Product,Region,Sales,Profit,Year
+1,Laptop,North,50000,8000,2023
+2,Mobile,South,25000,4000,2023
+3,Tablet,East,18000,2500,2023
+4,Laptop,West,52000,8500,2024
+5,Mobile,North,27000,4200,2024
+6,Tablet,South,19000,2800,2024
+7,Laptop,East,48000,7500,2023
+8,Mobile,West,26000,4100,2024
+9,Tablet,North,20000,3000,2023
+10,Laptop,South,55000,9000,2024
